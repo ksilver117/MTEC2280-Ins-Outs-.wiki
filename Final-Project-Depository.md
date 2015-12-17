@@ -26,7 +26,7 @@ Negative side:
 	might have different answers, which means even if they have some right answer and wrongs, we are not able to apply that yet.
 
 Wiring:
-![](http://imgur.com/H4n8gXd)
+![](http://i.imgur.com/H4n8gXd.jpg)
 
 The files can be found in my repository at this link:
 https://github.com/ksilver117/MTEC2280-Ins-Outs-/tree/master/Final-Project-Depository
